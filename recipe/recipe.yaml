@@ -1,5 +1,5 @@
 context:
-  version: "3.5.5"
+  version: "3.7.0"
   major_version: "3"
   repo_name: "gz-cmake"
   name: "gz-cmake3"
@@ -11,7 +11,7 @@ recipe:
 
 source:
   - url: "https://github.com/gazebosim/${{ repo_name }}/archive/${{ repo_name }}${{ major_version }}_${{ version }}.tar.gz"
-    sha256: "95c8733a4488d1858ad4efa5ebb9cd04e0d2126bfe168c8cb6e5d418db9326ea"
+    sha256: "1a97a750e9260ae0b6224d762cae06f79bb0f2cbb0d5cc5f404acd52dafccf49"
 
 build:
   number: 0
